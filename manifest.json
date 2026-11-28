@@ -1,35 +1,35 @@
 {
   "analysis": {
-    "body_property": "acx",
-    "return_object_var": "xI",
-    "route_parts_var": "xT",
-    "route_path_var": "xd",
-    "router_function": "og",
-    "seed_var": "n11byr",
-    "session_hash_var": "LT",
-    "timer_outer_function": "tl",
-    "token_assignment_var": "xh",
-    "token_param": "_o",
-    "url_property": "khc"
+    "body_property": "s3",
+    "return_object_var": "xq",
+    "route_parts_var": "xO",
+    "route_path_var": "xh",
+    "router_function": "or",
+    "seed_var": "iifgg",
+    "session_hash_var": "LW",
+    "timer_outer_function": "oI",
+    "token_assignment_var": "xF",
+    "token_param": "_liz",
+    "url_property": "vy6"
   },
   "bundle": {
-    "deobfuscated_sha256": "8b812066085749671d3dadd8467dcda0dd540c6f2c22cab09daccf56fd5587e8",
-    "deobfuscated_size": 286833,
-    "id": "sha256-4899590d9e91a463a737",
-    "sha256": "4899590d9e91a463a737dc90bfe3523b1e5a41aae715977ca4b6d24c9e0e017f",
-    "url": "https://cdn.korail.com/dyna/0OfQwVoYsXPZm7wOyKo5I3Wx632Hzoxz.js"
+    "deobfuscated_sha256": "3153aa16b44ccd6653392a783e35668937ca14e34815d568f1eb757d271d193f",
+    "deobfuscated_size": 286349,
+    "id": "sha256-430db75bb00c295148aa",
+    "sha256": "430db75bb00c295148aad2a89c939c39d9b0462b69774b1f250c18b487879320",
+    "url": "https://cdn.korail.com/dyna/B4WEAoBoim1lrPqwwzpxTjo1w65spvBq.js"
   },
   "compiler": {
     "analyzer": "structural-anchor-v1",
     "name": "build_generator_auto.py"
   },
   "loader": {
-    "sha256": "cdab2a89eb57188de2a450ab4a3395926b5ab8da6ec8e59b438c4af5824a0e4f"
+    "sha256": "45f20b8bc27f6bea1c0bcc45fc744ffcfe37159754c7c1124dfe6df7575cb1b0"
   },
   "output": {
     "filename": "candidate-generate-token.js",
-    "sha256": "d8a0f9b58ef61d1fc7b77620e8120f36e94b3f1819d4ff0faa4c73b79da47c24",
-    "size": 395039
+    "sha256": "c313f13fbdb8f1686a8706252f6e7914e266d6b6e8397906f31110440eda96a1",
+    "size": 394346
   },
   "patch_counts": {
     "route_state_export": 1,
