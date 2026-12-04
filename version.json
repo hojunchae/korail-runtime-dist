@@ -1,13 +1,13 @@
 {
-  "bundle_name": "sha256-134c267c4387ad39ce73",
-  "bundle_sha256": "134c267c4387ad39ce739d4375888a4b0d7ccdc481e885ae925c65ef737d02c0",
+  "bundle_name": "sha256-f13c300d2674cd4465a2",
+  "bundle_sha256": "f13c300d2674cd4465a2eefbf5a037d835c495b3e935fe9cdb41559091559e38",
   "encoding": "Base13",
-  "manifest_sha256": "46d67b50f5770823eee7dcea5b1362213b57c7f320627cbaf05b998d1eed2267",
+  "manifest_sha256": "e1ea0430cb2b58b39bf35e61ef1750c7a6db6284a109286fde641e7b5edfa1d8",
   "runtime_api": 1,
   "schema_version": "4.0",
-  "sha256": "d9d93fa363df4d8c78f52761663a66c5e29bbd09b787ece08aaf49310853458f",
-  "source_commit": "2b9d28afccecf7a8e213bb671d64eb22f9a32a10",
+  "sha256": "1e9cc8eab842cc3cc3ab440c4fc38716856ac158d7b434b472cd351adcca7a01",
+  "source_commit": "f113a629c97086c9039d7844494f4cb070d7306b",
   "source_repo": "hojunchae/korail-pyto",
-  "token_param": "_al5",
-  "updated_at": "2026-12-03T17:14:49.458935+00:00"
+  "token_param": "_o",
+  "updated_at": "2026-12-04T22:28:41.848602+00:00"
 }
