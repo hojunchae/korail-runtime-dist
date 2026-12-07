@@ -20,16 +20,16 @@
     "url": "https://cdn.korail.com/dyna/G9XxZJa2pYjIAHEwu7WOBclz0XFEsYRO.js"
   },
   "compiler": {
-    "analyzer": "structural-anchor-v1",
+    "analyzer": "structural-anchor-v2",
     "name": "build_generator_auto.py"
   },
   "loader": {
-    "sha256": "10ef5be0ea6ec9f99b13b809fc461a95f4427ba86d3df3e1b0a2fb743cdff5de"
+    "sha256": "b859dd0690bed1e5b94ebfefcfe0d917db403146a1f34f72d1fe8dd98f13fa4e"
   },
   "output": {
     "filename": "candidate-generate-token.js",
-    "sha256": "176a051282a87ca6af26479c20807838275a8e80dff087bbfba8e0b95c3cef8e",
-    "size": 395159
+    "sha256": "fb6e3f4ad8abd5dd54d621a6a276dd5aba129a68c351e251e45c97e0881dd467",
+    "size": 395911
   },
   "patch_counts": {
     "route_state_export": 1,
