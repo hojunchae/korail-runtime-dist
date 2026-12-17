@@ -1,13 +1,13 @@
 {
-  "bundle_name": "sha256-cf1e01a45dce85385e25",
-  "bundle_sha256": "cf1e01a45dce85385e253bca4be6f92aaac8b85e601344c910572ff6b94cec3f",
+  "bundle_name": "sha256-e7523c809265c2c9d684",
+  "bundle_sha256": "e7523c809265c2c9d684a80e2c92574f1b23653d734d6e66e580fb970b94ea4f",
   "encoding": "Base13",
-  "manifest_sha256": "72eb4ab996eca6faf1e127a4758ac5743309244f1b017bbd19c136c8cd90761f",
+  "manifest_sha256": "7b86f6bd61b15ca41b3934f576f26bdce5e465c88ffaee7ede7418ff049d4ebe",
   "runtime_api": 1,
   "schema_version": "4.0",
-  "sha256": "07d234029ef04d8bd9f4cecff9986dac4dfa9b93af25101446d384b4b046bbdc",
-  "source_commit": "485e768d9be3fe1e9714b188525eea93ed3eaa35",
+  "sha256": "6ccdd5458ab542fb4384e03f5a3aa231be73f2dbf46c3726ded7eb2e1bbc0dc8",
+  "source_commit": "41a1e7d30ff757e5340e52f3f51ded6a7a33e1c9",
   "source_repo": "hojunchae/korail-pyto",
-  "token_param": "cez_",
-  "updated_at": "2026-12-16T22:37:52.216343+00:00"
+  "token_param": "_uf4",
+  "updated_at": "2026-12-17T19:42:38.976641+00:00"
 }
